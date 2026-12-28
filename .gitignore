@@ -1,0 +1,8 @@
+.claude/
+.env*
+node_modules/
+*.log
+__pycache__/
+*.pyc
+.pytest_cache/
+ai-citation-audit/
